@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    functions
+
+<!-- 
+    <script>
+ function greet(name){ // parameters
+    console.log("Hello ",name);
+}
+ 
+greet("Sanjay"); // arguments
+greet("Charani");
+greet("Sanjay Katkuri");
+
+    </script> -->
+
+
+
+
+
+<script>
+
+
+// function sum(a,b){
+//     console.log("the sum is ",a+b);
+// }
+
+// sum(10,20);
+// sum(100,200);
+
+
+
+
+// retuen a value
+
+// function sum(a,b){
+//     return a+b;
+// }
+
+// console.log(sum(4,5) + sum(10,20));
+ 
+// // console.log("the sum is ",sum(10,20));
+// // console.log("the sum is ",sum(100,200));
+
+
+// function arraysum(arr){
+//     var sum = 0;
+//     for(var i = 0; i < arr.length; i++){
+//         sum += arr[i];
+//     }
+//     return sum;
+// }
+
+// var arr1 = [3,4,5];
+// var arr2 = [10,20,30,40];
+
+
+// console.log(arraysum(arr1));
+// console.log(arraysum(arr2));
+// </script>
+
+
+
+<!-- 
+<script>
+
+// function expression
+
+var arraysum = function(arr){
+    var sum = 0;
+    console.log(arguments);
+    for(var i = 0; i < arguments.length; i++){
+        sum += arguments[i];
+    }
+    return sum;
+}
+
+console.log(arraysum(10,20,30,40));
+console.log(arraysum(3,4,5));
+
+</script> -->
+
+
+
+<script>
+
+// function strchar(){
+// console.log(arguments);
+//     for(var i = 0; i < arguments.length; i++){
+//         console.log(arguments[i]);
+    
+//     }
+
+// </script>
+
+
+
+
+<!-- 
+
+// assignment
+dosomething(2,"", true, [1,2,3], {name: "sanjay"});
+o/p : {
+    number: 2,
+    boolean: true,
+    string: "",
+}
+
+ -->
+
+
+<!-- 
+ // calling a function by using anothr function
+
+ <script>
+    function average(a,b,fn){
+        return (a+b)/2;
+    }
+
+    function add(a,b){
+        return a+b;
+    }
+
+    function sub(a,b){
+        return a-b;
+    }
+
+    function mul(a,b){
+        return a*b;
+    }
+
+
+    var result = average(10,20,add);
+    console.log(result);
+
+    var result1 = average(10,20,sub);
+    console.log(result1);   
+
+    var result2 = average(10,20,mul);
+    console.log(result2);
+
+
+ </script> -->
+=================================================================
+assignment 
+
+cmToIn
+inToCm
+
+convert(fn,10)
+
+inch to cm
+cm to inch
+
+inch = 2.45cms
+cm = inch/2.54
+
+convert(cmToIn,10) 
+10/2.54
+convert(inToCm,10)
+2.54*10
+
+=================================================================
+
+
+<script>
+// IIFE / self invoking function
+
+// immediately invoked function Execution
+
+// function sum(a,b){
+//     console.log(a+b);   
+// }
+
+// (4,5); // this will not work
+
+
+
+// var result = (function(a,b){
+//     return a+b;
+// })(4,5);
+
+
+
+// console.log(result);
+
+
+
+
+// recursion function ===============================================
+
+// function countDown(fromnumber){
+//     console.log(fromnumber);
+//     var nextNum = fromnumber - 1;
+
+//     if(nextNum > 0){
+//         countDown(nextNum);
+//     }
+// }
+
+// countDown(5);
+
+// ==================================================================
+
+// time for assignment 
+
+
+function fibonacciseries(n){
+
+    var fibonacciseries = [0,1];
+
+    for(var i = 2; i < n; i++){
+        fibonacciseries[i] = fibonacciseries[i-1] + fibonacciseries[i-2];
+    }
+
+    return fibonacciseries[n-1] + fibonacciseries[n-2];
+}
+
+
+
+
+function sum(a = 20,b){
+    return a+b;
+}
+
+console.log(sum(5,10));
+console.log(sum());
+
+
+
+
+</script>
+
+
+</body>
+</html>
+
